@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{ed902e07-5c0e-4b09-9843-a11dc1d02eb8}">
+	<object class="AudioFile" id="{e376f929-645b-4b8f-aa6c-eb20386d8d98}">
 		<property name="assetPath">
-			<value>RelevantStuff/AvatarMelee4.wav</value>
+			<value>RelevantStuff/AvatarMelee2.2.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

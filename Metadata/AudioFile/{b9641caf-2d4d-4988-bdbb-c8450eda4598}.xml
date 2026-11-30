@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{a7633fba-97cb-4449-9a7f-e680a676c8eb}">
+	<object class="AudioFile" id="{b9641caf-2d4d-4988-bdbb-c8450eda4598}">
 		<property name="assetPath">
-			<value>RelevantStuff/AvatarMelee2.wav</value>
+			<value>RelevantStuff/AvatarMelee1.2.wav</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>
@@ -11,7 +11,7 @@
 			<value>2</value>
 		</property>
 		<property name="length">
-			<value>0.5</value>
+			<value>0.33965986394557823</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{318fc3fd-7d05-4a34-8c96-95a7838be60a}</destination>
