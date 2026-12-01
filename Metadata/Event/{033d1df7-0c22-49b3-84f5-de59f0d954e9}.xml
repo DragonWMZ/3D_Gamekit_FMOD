@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{033d1df7-0c22-49b3-84f5-de59f0d954e9}">
+		<property name="color">
+			<value>Red</value>
+		</property>
 		<property name="name">
 			<value>PLY_Melee_Atk</value>
 		</property>
