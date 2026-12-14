@@ -121,7 +121,7 @@
 			<value>0</value>
 		</property>
 		<property name="length">
-			<value>10</value>
+			<value>9.5</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{3e6d645c-a9ea-48fd-8ce5-3cfba235cefb}</destination>
